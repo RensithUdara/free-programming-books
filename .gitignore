@@ -286,7 +286,4 @@ dist
 # #########################################################
 # User Custom
 # ########
-.env
-.env.*
-.env.local
-.env.production
+config.bat
